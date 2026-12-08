@@ -1,0 +1,20 @@
+{
+  "name": "pytest_rich",
+  "package": "pytest-rich",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_rich — مكتبة pytest_rich للغة APL للغة APL",
+  "description": "مكتبة pytest_rich للغة APL. كلمات عربية للغة APL تلف حزمة pytest_rich.",
+  "entry": "pytest_rich_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-rich"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_rich"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_rich"
+}
